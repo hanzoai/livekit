@@ -18,7 +18,7 @@ import (
 	"strconv"
 	"time"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 	"github.com/prometheus/client_golang/prometheus"
 	"go.uber.org/atomic"
 

@@ -18,7 +18,7 @@ import (
 	"slices"
 	"strings"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 
 	"github.com/livekit/protocol/livekit"
 )

@@ -27,7 +27,7 @@ import (
 	"strconv"
 	"time"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 	"github.com/pion/turn/v5"
 	"github.com/rs/cors"
 	"github.com/twitchtv/twirp"

@@ -17,7 +17,7 @@ package prometheus
 import (
 	"time"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/twitchtv/twirp"
 	"go.uber.org/atomic"
