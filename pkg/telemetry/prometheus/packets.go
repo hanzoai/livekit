@@ -15,8 +15,8 @@
 package prometheus
 
 import (
-	metric "lux.network/metric"
 	"go.uber.org/atomic"
+	metric "lux.network/metric"
 
 	"github.com/livekit/protocol/livekit"
 )

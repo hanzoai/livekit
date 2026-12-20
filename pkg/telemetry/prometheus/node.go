@@ -17,10 +17,10 @@ package prometheus
 import (
 	"time"
 
-	metric "lux.network/metric"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/twitchtv/twirp"
 	"go.uber.org/atomic"
+	metric "lux.network/metric"
 
 	"github.com/livekit/protocol/livekit"
 	"github.com/livekit/protocol/rpc"

@@ -27,13 +27,13 @@ import (
 	"strconv"
 	"time"
 
-	metric "lux.network/metric"
 	"github.com/pion/turn/v5"
 	"github.com/rs/cors"
 	"github.com/twitchtv/twirp"
 	"github.com/urfave/negroni/v3"
 	"go.uber.org/atomic"
 	"golang.org/x/sync/errgroup"
+	metric "lux.network/metric"
 
 	"github.com/livekit/protocol/auth"
 	"github.com/livekit/protocol/livekit"
